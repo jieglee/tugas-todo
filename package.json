@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "expo": "^54.0.32",
+    "expo-image-picker": "~17.0.10",
+    "expo-sqlite": "~16.0.10",
+    "react-native-paper": "^5.14.5"
+  }
+}
